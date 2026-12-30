@@ -1,0 +1,19 @@
+{
+  "name": "Lueminy Vitória — Discoteca",
+  "short_name": "Discoteca",
+  "description": "Uma discoteca em 3D com as suas fotos e músicas prontas para tocar",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#07040a",
+  "theme_color": "#07040a",
+  "icons": [
+    {
+      "src": "icone-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
